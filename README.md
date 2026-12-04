@@ -16,9 +16,13 @@ Here are some ideas to get you started:
 -->
 
 
-I’m a Mining Engineering undergraduate at McGill University. I use SolidWorks and Siemens NX for mechanical CAD and am interested in how AI can augment autonomous machines.
+I’m a Mining Engineering undergraduate at McGill University. I use SolidWorks and Siemens NX for mechanical CAD, hold the Certified SolidWorks Associate (CSWA) credential, and am interested in how AI can augment autonomous machines.
 
-I previously served as captain of **Iron Maple 5516**.
+### Robotics experience
+
+- **Iron Maple 5516** (FIRST Robotics Competition) — former captain and hardware lead. I led a team of more than 30 members, coordinated mechanical design and fabrication, and designed robot components in SolidWorks. [Shenzhen Robotics Alliance on GitHub](https://github.com/Shenzhen-Robotics-Alliance)
+- **UBTECH Robotics** — as a data collection intern, I operated robotic systems to collect motion data and annotated images from robot cameras to support motion planning.
+- **McGill Rocket Team** — as an aerostructures member, I’m developing Siemens NX skills for aerospace structural design.
 
 ### Current projects
 

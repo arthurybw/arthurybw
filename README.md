@@ -20,8 +20,7 @@ I’m a Mining Engineering undergraduate at McGill University. I use SolidWorks 
 
 ### Robotics experience
 
-- **Iron Maple 5516** (FIRST Robotics Competition) — former captain and hardware lead. I led a team of more than 30 members, coordinated mechanical design and fabrication, and designed robot components in SolidWorks. [Shenzhen Robotics Alliance on GitHub](https://github.com/Shenzhen-Robotics-Alliance)
-- **UBTECH Robotics** — as a data collection intern, I operated robotic systems to collect motion data and annotated images from robot cameras to support motion planning.
+- **Iron Maple 5516** (FIRST Robotics Competition) — former captain and hardware lead. [Shenzhen Robotics Alliance on GitHub](https://github.com/Shenzhen-Robotics-Alliance)
 - **McGill Rocket Team** — as an aerostructures member, I’m developing Siemens NX skills for aerospace structural design.
 
 ### Current projects

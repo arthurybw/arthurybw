@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+I’m a Mining Engineering undergraduate at McGill University. I use SolidWorks and Siemens NX for mechanical CAD and am interested in how AI can augment autonomous machines.
+
+### Current projects
+
+- **Motorized robotic gripper** — mechanical design and CAD.
+- **Autonomous inspection rover** — in development.
+
+[Engineering portfolio](https://arthurybw.com/)

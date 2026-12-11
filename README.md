@@ -22,6 +22,7 @@ I’m a Mining Engineering undergraduate at McGill University. I use SolidWorks 
 
 - Certified SOLIDWORKS Additive Manufacturing Associate (CSWA-AM) · Dassault Systèmes · Dec 2026
 - Certified ENOVIA Collaborative Industry Innovator – Associate · Dassault Systèmes · Dec 2026
+- Certified SOLIDWORKS Associate (CSWA) · Dassault Systèmes · Dec 2025
 
 ### Robotics experience
 

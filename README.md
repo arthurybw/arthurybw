@@ -18,6 +18,11 @@ Here are some ideas to get you started:
 
 I’m a Mining Engineering undergraduate at McGill University. I use SolidWorks and Siemens NX for mechanical CAD, hold the Certified SolidWorks Associate (CSWA) credential, and am interested in how AI can augment autonomous machines.
 
+### Certifications
+
+- Certified SOLIDWORKS Additive Manufacturing Associate (CSWA-AM) · Dassault Systèmes · Dec 2026
+- Certified ENOVIA Collaborative Industry Innovator – Associate · Dassault Systèmes · Dec 2026
+
 ### Robotics experience
 
 - **Iron Maple 5516** (FIRST Robotics Competition) — former captain and hardware lead. [Shenzhen Robotics Alliance on GitHub](https://github.com/Shenzhen-Robotics-Alliance)
